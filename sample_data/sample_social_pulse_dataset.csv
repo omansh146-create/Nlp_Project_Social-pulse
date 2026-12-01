@@ -1,0 +1,151 @@
+text,platform,age,gender,location,timestamp,true_sentiment
+Customer support resolved my billing issue in under 5 minutes! Super polite and efficient service @support.,Facebook,31,Female,"Sydney, Australia",2026-11-27 07:12:59,Positive
+Waited on call for 45 minutes and the agent abruptly hung up. Worst customer service ever encountered!,YouTube,17,Male,,2026-10-13 12:48:59,Negative
+"Reachable customer care team, answered my questions about the return policy accurately.",Facebook,21,Male,,2026-11-20 19:51:59,Positive
+Sent three emails to support regarding my account lockout and haven't received a single reply. Unacceptable.,LinkedIn,19,Female,"Mumbai, India",2026-10-23 01:45:59,Negative
+"Just spoke with the helpdesk agent, they said a ticket has been opened for tracking.",Instagram,28,Prefer not to say,"Toronto, Canada",2026-10-19 10:46:59,Neutral
+Big shoutout to the social support team for helping me restore access so quickly! Truly lifesavers.,Instagram,28,,"Pune, India",2026-10-05 22:02:59,Positive
+Customer service was completely clueless about their own return policy. Total waste of my afternoon.,Twitter,24,Female,"Tokyo, Japan",2026-10-18 13:06:59,Negative
+The chat support bot asked me to verify my phone number before connecting to an advisor.,Facebook,26,Male,"San Francisco, USA",2026-10-18 10:51:59,Neutral
+"Incredible customer care! Not only did they fix the error, they gave me a courtesy credit.",YouTube,23,Female,"New York, USA",2026-10-25 22:11:59,Positive
+Automated phone tree kept looping me back to the main menu without transferring to a human.,Reddit,26,Female,"Tokyo, Japan",2026-10-29 18:23:59,Negative
+Support team responded that office hours are 9 AM to 6 PM Monday to Friday.,Reddit,26,Male,"San Francisco, USA",2026-10-23 21:15:59,Neutral
+Prompt and courteous resolution by the support specialist today. Very satisfied with the outcome.,YouTube,31,Female,"Tokyo, Japan",2026-10-28 09:11:59,Positive
+The build quality of this new phone is spectacular! Premium matte finish and feels sturdy in hand.,LinkedIn,64,Prefer not to say,"Delhi, India",2026-11-13 13:14:59,Positive
+Extremely flimsy materials used for the casing. Started creaking after just two weeks of light use.,Facebook,31,Female,"Bengaluru, India",2026-10-29 14:53:59,Negative
+"The OLED display is crisp, vibrant, and battery life easily lasts a day and a half.",Facebook,24,Non-Binary,"Pune, India",2026-11-23 10:39:59,Positive
+Disappointed with the camera sensor in low light. Grainy photos and slow autofocus.,YouTube,23,Non-Binary,"Delhi, India",2026-11-08 00:38:59,Negative
+"The package includes a USB-C charging cable, warranty card, and quick start guide.",Twitter,23,Male,"Hyderabad, India",2026-11-26 08:12:59,Neutral
+Hands down the most comfortable wireless headphones I have ever worn. Noise cancellation is magic!,Twitter,33,Male,"Tokyo, Japan",2026-10-31 07:17:59,Positive
+The hinge broke on day three. Very poor durability for a product advertised as rugged.,Instagram,26,Non-Binary,"Sydney, Australia",2026-10-13 12:26:59,Negative
+The device weighs 185 grams and comes with a 5000 mAh internal battery.,LinkedIn,28,Male,"Hyderabad, India",2026-10-05 00:08:59,Neutral
+Sleek minimalist industrial design. Looks stunning on my work desk and setup.,YouTube,26,,"Delhi, India",2026-10-14 17:04:59,Positive
+Buttons are loose and feel cheap. Definitely not worth the flagship price tag.,Twitter,19,Male,"Bengaluru, India",2026-11-16 08:43:59,Negative
+"Color options available in the retail store are Midnight Black, Ice Silver, and Ocean Teal.",LinkedIn,24,Female,"New York, USA",2026-10-28 03:36:59,Neutral
+Remarkable ergonomics and buttery smooth 120Hz refresh rate. Exceeded all my expectations!,Facebook,,Male,,2026-11-16 00:58:59,Positive
+The new v4.2 update made the interface so snappy and responsive! Love the redesign #TechUpdate,Twitter,21,Female,"Hyderabad, India",2026-11-24 16:35:59,Positive
+The latest app update crashes immediately upon login on Android 14. Completely broken and unusable!,YouTube,28,Female,"Hyderabad, India",2026-10-11 03:38:59,Negative
+"Search filters are much faster now, saves me so much time browsing items.",LinkedIn,23,,"San Francisco, USA",2026-10-17 04:25:59,Positive
+Severe memory leak in the desktop version. Freezes my laptop whenever I open two tabs.,LinkedIn,31,Male,"Hyderabad, India",2026-10-18 20:10:59,Negative
+The application was updated to version 3.8.1 this morning with security patches.,YouTube,19,Female,"Toronto, Canada",2026-10-10 15:39:59,Neutral
+Dark mode looks gorgeous and the offline synchronization works like a charm. Well done devs!,Twitter,19,Male,"Berlin, Germany",2026-10-16 08:45:59,Positive
+Constant network timeout errors and buggy push notifications. Please roll back this update.,Twitter,24,Male,"Hyderabad, India",2026-11-12 12:27:59,Negative
+"App permissions requested are camera, microphone, and approximate location access.",Reddit,19,Male,"Mumbai, India",2026-10-01 04:46:59,Neutral
+Zero lag even when processing huge files. Such a massive performance improvement over last year.,YouTube,19,Female,"Mumbai, India",2026-11-25 21:30:59,Positive
+Battery drain is insane after the background sync feature was introduced. Lost 40% in two hours.,Instagram,33,Male,"Tokyo, Japan",2026-11-02 14:49:59,Negative
+The system requires a restart to finish installing the new desktop software build.,YouTube,28,Female,"Mumbai, India",2026-11-17 07:16:59,Neutral
+Smooth transition animations and instant loading times. Really enjoying the new layout!,Instagram,21,Male,"Toronto, Canada",2026-10-31 23:04:59,Positive
+Ordered yesterday evening and it arrived at my doorstep by 10 AM today! Incredible delivery speed.,Twitter,24,Female,"Tokyo, Japan",2026-10-16 19:54:59,Positive
+Package was delivered completely crushed and soaked in rain. Items inside were ruined.,LinkedIn,24,,"Sydney, Australia",2026-11-26 18:41:59,Negative
+"Driver was courteous, called before arriving, and placed the parcel safely at the door.",Twitter,26,Female,"Delhi, India",2026-11-27 01:20:59,Positive
+Tracking status hasn't moved from 'Dispatched' in over 10 days. Courier has zero accountability.,Facebook,19,Male,"Berlin, Germany",2026-11-16 19:06:59,Negative
+The package was shipped via standard logistics carrier with tracking number TRK994821.,Reddit,52,Male,,2026-11-17 00:57:59,Neutral
+Eco-friendly recyclable packaging and bubble-wrap kept everything completely intact. 10/10 fulfillment.,LinkedIn,38,Female,"Mumbai, India",2026-10-24 16:01:59,Positive
+Driver claimed 'Address not found' without even calling or attempting delivery. Terrible delivery partner.,LinkedIn,33,Female,"Hyderabad, India",2026-10-14 14:49:59,Negative
+Estimated arrival date according to the logistics portal is Thursday before 8 PM.,Reddit,21,Male,"Toronto, Canada",2026-10-26 12:00:59,Neutral
+"Arrived two days ahead of schedule, perfectly packed with invoice attached.",YouTube,17,Female,"Pune, India",2026-10-02 17:45:59,Positive
+Still waiting for my package that was promised for delivery last Friday. Misleading delivery estimates.,LinkedIn,31,Prefer not to say,"Berlin, Germany",2026-10-12 22:09:59,Negative
+Delivery window specified on the tracking slip is between 2 PM and 5 PM.,Facebook,24,Male,"Sydney, Australia",2026-11-11 20:30:59,Neutral
+Super reliable delivery! The real-time live map tracking gave me complete peace of mind.,LinkedIn,,Female,"Mumbai, India",2026-11-15 23:39:59,Positive
+The annual student discount makes this software an absolute bargain for the value it delivers!,Instagram,23,Male,"Tokyo, Japan",2026-10-25 11:54:59,Positive
+Sneaky auto-renewal charged my card without any prior email notice or notification. Demanding refund!,Reddit,23,Female,"San Francisco, USA",2026-11-20 08:45:59,Negative
+Very transparent tier pricing with no hidden fees or surprise usage charges. Highly appreciate that.,Facebook,24,Male,"Sydney, Australia",2026-10-11 11:12:59,Positive
+Price increased by 35% without adding any noticeable new features. Time to cancel my subscription.,Instagram,26,Male,"Tokyo, Japan",2026-10-19 21:58:59,Negative
+Monthly subscription costs $14.99 while the annual plan is billed at $119 per year.,Reddit,17,Male,"London, UK",2026-10-27 10:43:59,Neutral
+Great return on investment. The productivity gains easily offset the software license cost.,Reddit,23,Female,"Mumbai, India",2026-11-19 03:21:59,Positive
+They charge an exorbitant cancellation fee if you exit the annual plan early. Predatory billing practices.,Reddit,28,Male,"Mumbai, India",2026-10-29 18:58:59,Negative
+Invoices are available for download in PDF format under the Account Settings billing section.,LinkedIn,58,Non-Binary,"Berlin, Germany",2026-11-22 14:04:59,Neutral
+Free trial allowed me to thoroughly test all premium features before committing to payment.,YouTube,42,Female,"London, UK",2026-10-16 22:00:59,Positive
+Hidden transaction fees added at checkout that were never mentioned earlier. Very deceitful.,Facebook,31,Female,"Sydney, Australia",2026-10-18 21:24:59,Negative
+"The service offers payment via Credit Card, PayPal, Apple Pay, and Net Banking.",Instagram,26,Female,"Sydney, Australia",2026-10-13 16:33:59,Neutral
+Exceptional value for small businesses and independent creators alike. Worth every single penny!,LinkedIn,24,Male,"Berlin, Germany",2026-11-13 15:01:59,Positive
+Review: Customer support resolved my billing issue in under 5 minutes! Super polite and efficient service @support.,LinkedIn,47,Female,"San Francisco, USA",2026-11-04 13:54:59,Positive
+Review: Waited on call for 45 minutes and the agent abruptly hung up. Worst customer service ever encountered!,YouTube,24,Male,"Tokyo, Japan",2026-11-13 02:53:59,Negative
+"Update: Reachable customer care team, answered my questions about the return policy accurately.",LinkedIn,52,Non-Binary,"Tokyo, Japan",2026-10-01 16:48:59,Positive
+Just wanted to say: Sent three emails to support regarding my account lockout and haven't received a single reply. Unacceptable.,Reddit,21,Female,"New York, USA",2026-11-18 02:24:59,Negative
+"Just wanted to say: Just spoke with the helpdesk agent, they said a ticket has been opened for tracking.",Instagram,24,Female,"Hyderabad, India",2026-11-10 16:56:59,Neutral
+Feedback: Big shoutout to the social support team for helping me restore access so quickly! Truly lifesavers.,Twitter,47,Female,"Bengaluru, India",2026-10-31 11:14:59,Positive
+Review: Customer service was completely clueless about their own return policy. Total waste of my afternoon.,Reddit,21,Male,"Sydney, Australia",2026-10-07 19:26:59,Negative
+"Honestly, The chat support bot asked me to verify my phone number before connecting to an advisor.",YouTube,,Male,"San Francisco, USA",2026-11-14 20:11:59,Neutral
+"Review: Incredible customer care! Not only did they fix the error, they gave me a courtesy credit.",Facebook,21,Female,"Mumbai, India",2026-11-20 08:57:59,Positive
+"Honestly, Automated phone tree kept looping me back to the main menu without transferring to a human.",Instagram,28,Male,,2026-10-27 05:13:59,Negative
+Just wanted to say: Support team responded that office hours are 9 AM to 6 PM Monday to Friday.,Instagram,33,Female,"Tokyo, Japan",2026-10-18 09:58:59,Neutral
+Review: Prompt and courteous resolution by the support specialist today. Very satisfied with the outcome.,LinkedIn,33,Female,"Mumbai, India",2026-10-18 04:22:59,Positive
+Just wanted to say: The build quality of this new phone is spectacular! Premium matte finish and feels sturdy in hand.,YouTube,23,,"Bengaluru, India",2026-10-31 20:29:59,Positive
+My thoughts: Extremely flimsy materials used for the casing. Started creaking after just two weeks of light use.,Instagram,26,Male,"Hyderabad, India",2026-10-05 21:53:59,Negative
+"Just wanted to say: The OLED display is crisp, vibrant, and battery life easily lasts a day and a half.",LinkedIn,21,Male,"Delhi, India",2026-10-05 23:21:59,Positive
+Just wanted to say: Disappointed with the camera sensor in low light. Grainy photos and slow autofocus.,Facebook,28,Male,"Sydney, Australia",2026-11-05 00:29:59,Negative
+"Feedback: The package includes a USB-C charging cable, warranty card, and quick start guide.",LinkedIn,21,Female,"Toronto, Canada",2026-11-18 12:18:59,Neutral
+Update: Hands down the most comfortable wireless headphones I have ever worn. Noise cancellation is magic!,Reddit,21,Male,"Mumbai, India",2026-11-22 20:25:59,Positive
+Update: The hinge broke on day three. Very poor durability for a product advertised as rugged.,Instagram,16,Female,"Toronto, Canada",2026-10-19 12:15:59,Negative
+Feedback: The device weighs 185 grams and comes with a 5000 mAh internal battery.,LinkedIn,16,Male,"Delhi, India",2026-10-17 05:14:59,Neutral
+"Honestly, Sleek minimalist industrial design. Looks stunning on my work desk and setup.",LinkedIn,26,Female,"Pune, India",2026-10-05 21:14:59,Positive
+Review: Buttons are loose and feel cheap. Definitely not worth the flagship price tag.,LinkedIn,31,Male,"London, UK",2026-10-20 08:34:59,Negative
+"My thoughts: Color options available in the retail store are Midnight Black, Ice Silver, and Ocean Teal.",YouTube,26,Non-Binary,"Hyderabad, India",2026-10-17 11:12:59,Neutral
+Update: Remarkable ergonomics and buttery smooth 120Hz refresh rate. Exceeded all my expectations!,Reddit,19,,"Berlin, Germany",2026-10-30 23:09:59,Positive
+Update: The new v4.2 update made the interface so snappy and responsive! Love the redesign #TechUpdate,Instagram,28,Male,"Tokyo, Japan",2026-11-07 11:58:59,Positive
+Update: The latest app update crashes immediately upon login on Android 14. Completely broken and unusable!,LinkedIn,21,Female,"Delhi, India",2026-10-10 23:45:59,Negative
+"Feedback: Search filters are much faster now, saves me so much time browsing items.",YouTube,24,Female,"Pune, India",2026-11-02 07:38:59,Positive
+Just wanted to say: Severe memory leak in the desktop version. Freezes my laptop whenever I open two tabs.,Twitter,38,Male,,2026-10-15 12:00:59,Negative
+Review: The application was updated to version 3.8.1 this morning with security patches.,YouTube,64,Female,,2026-11-17 19:37:59,Neutral
+Review: Dark mode looks gorgeous and the offline synchronization works like a charm. Well done devs!,Facebook,21,Female,"Mumbai, India",2026-10-31 01:33:59,Positive
+My thoughts: Constant network timeout errors and buggy push notifications. Please roll back this update.,Instagram,33,Male,"San Francisco, USA",2026-11-22 07:09:59,Negative
+"Just wanted to say: App permissions requested are camera, microphone, and approximate location access.",Twitter,23,Female,"Delhi, India",2026-11-12 07:36:59,Neutral
+Just wanted to say: Zero lag even when processing huge files. Such a massive performance improvement over last year.,Twitter,23,Male,"Hyderabad, India",2026-10-18 07:15:59,Positive
+My thoughts: Battery drain is insane after the background sync feature was introduced. Lost 40% in two hours.,LinkedIn,24,,"Hyderabad, India",2026-11-14 19:26:59,Negative
+Review: The system requires a restart to finish installing the new desktop software build.,Twitter,19,Non-Binary,"Mumbai, India",2026-11-10 18:38:59,Neutral
+Feedback: Smooth transition animations and instant loading times. Really enjoying the new layout!,Instagram,21,Prefer not to say,"Toronto, Canada",2026-10-10 02:19:59,Positive
+Review: Ordered yesterday evening and it arrived at my doorstep by 10 AM today! Incredible delivery speed.,YouTube,19,Male,"New York, USA",2026-11-29 06:24:59,Positive
+"Honestly, Package was delivered completely crushed and soaked in rain. Items inside were ruined.",Instagram,33,Male,"London, UK",2026-11-04 05:29:59,Negative
+"My thoughts: Driver was courteous, called before arriving, and placed the parcel safely at the door.",YouTube,23,Male,"Hyderabad, India",2026-11-06 02:21:59,Positive
+Just wanted to say: Tracking status hasn't moved from 'Dispatched' in over 10 days. Courier has zero accountability.,Twitter,24,Female,"Tokyo, Japan",2026-10-10 05:09:59,Negative
+Update: The package was shipped via standard logistics carrier with tracking number TRK994821.,YouTube,23,Male,"London, UK",2026-10-01 13:16:59,Neutral
+Just wanted to say: Eco-friendly recyclable packaging and bubble-wrap kept everything completely intact. 10/10 fulfillment.,Facebook,19,Female,"San Francisco, USA",2026-11-10 17:01:59,Positive
+My thoughts: Driver claimed 'Address not found' without even calling or attempting delivery. Terrible delivery partner.,Facebook,23,Male,"Toronto, Canada",2026-10-03 09:11:59,Negative
+Update: Estimated arrival date according to the logistics portal is Thursday before 8 PM.,Facebook,23,Female,"Tokyo, Japan",2026-11-14 17:35:59,Neutral
+"Update: Arrived two days ahead of schedule, perfectly packed with invoice attached.",Facebook,17,Female,"San Francisco, USA",2026-10-09 21:40:59,Positive
+Just wanted to say: Still waiting for my package that was promised for delivery last Friday. Misleading delivery estimates.,YouTube,21,Male,"Tokyo, Japan",2026-10-16 06:05:59,Negative
+Review: Delivery window specified on the tracking slip is between 2 PM and 5 PM.,Reddit,26,Male,"London, UK",2026-11-26 23:50:59,Neutral
+Review: Super reliable delivery! The real-time live map tracking gave me complete peace of mind.,Reddit,,Prefer not to say,"San Francisco, USA",2026-11-13 22:36:59,Positive
+My thoughts: The annual student discount makes this software an absolute bargain for the value it delivers!,Reddit,33,Female,"Pune, India",2026-11-13 23:08:59,Positive
+Feedback: Sneaky auto-renewal charged my card without any prior email notice or notification. Demanding refund!,LinkedIn,26,Male,,2026-11-08 13:38:59,Negative
+My thoughts: Very transparent tier pricing with no hidden fees or surprise usage charges. Highly appreciate that.,Reddit,23,Male,"Sydney, Australia",2026-11-19 11:50:59,Positive
+Update: Price increased by 35% without adding any noticeable new features. Time to cancel my subscription.,Facebook,26,,"Delhi, India",2026-11-07 01:53:59,Negative
+Update: Monthly subscription costs $14.99 while the annual plan is billed at $119 per year.,Twitter,23,Female,"New York, USA",2026-11-03 07:05:59,Neutral
+My thoughts: Great return on investment. The productivity gains easily offset the software license cost.,Reddit,33,Male,"New York, USA",2026-11-20 17:36:59,Positive
+"Honestly, They charge an exorbitant cancellation fee if you exit the annual plan early. Predatory billing practices.",Reddit,21,Male,"Toronto, Canada",2026-10-23 16:57:59,Negative
+Just wanted to say: Invoices are available for download in PDF format under the Account Settings billing section.,Twitter,19,Male,"San Francisco, USA",2026-11-22 10:30:59,Neutral
+"Honestly, Free trial allowed me to thoroughly test all premium features before committing to payment.",Facebook,16,Male,"Hyderabad, India",2026-11-10 16:47:59,Positive
+Just wanted to say: Hidden transaction fees added at checkout that were never mentioned earlier. Very deceitful.,Facebook,23,Non-Binary,"London, UK",2026-10-07 17:22:59,Negative
+"Review: The service offers payment via Credit Card, PayPal, Apple Pay, and Net Banking.",Reddit,23,Male,"Berlin, Germany",2026-11-17 13:16:59,Neutral
+Just wanted to say: Exceptional value for small businesses and independent creators alike. Worth every single penny!,Facebook,24,Non-Binary,,2026-10-23 20:35:59,Positive
+Just wanted to say: Customer support resolved my billing issue in under 5 minutes! Super polite and efficient service @support.,Reddit,19,Male,"New York, USA",2026-10-04 02:24:59,Positive
+Update: Waited on call for 45 minutes and the agent abruptly hung up. Worst customer service ever encountered!,Twitter,33,Female,"Delhi, India",2026-10-04 00:22:59,Negative
+"Update: Reachable customer care team, answered my questions about the return policy accurately.",YouTube,33,Male,"Hyderabad, India",2026-10-21 18:57:59,Positive
+Review: Sent three emails to support regarding my account lockout and haven't received a single reply. Unacceptable.,Twitter,58,Male,"Mumbai, India",2026-11-11 14:15:59,Negative
+"Honestly, Just spoke with the helpdesk agent, they said a ticket has been opened for tracking.",Instagram,21,Female,,2026-11-17 03:40:59,Neutral
+"Honestly, Big shoutout to the social support team for helping me restore access so quickly! Truly lifesavers.",Facebook,,Female,"London, UK",2026-11-01 21:46:59,Positive
+"Honestly, Customer service was completely clueless about their own return policy. Total waste of my afternoon.",Facebook,38,Male,"Delhi, India",2026-10-31 02:34:59,Negative
+Feedback: The chat support bot asked me to verify my phone number before connecting to an advisor.,Twitter,42,Female,"Mumbai, India",2026-10-08 22:46:59,Neutral
+"Feedback: Incredible customer care! Not only did they fix the error, they gave me a courtesy credit.",YouTube,23,Male,"Berlin, Germany",2026-10-27 17:57:59,Positive
+Feedback: Automated phone tree kept looping me back to the main menu without transferring to a human.,Twitter,28,Male,"London, UK",2026-11-25 21:33:59,Negative
+My thoughts: Support team responded that office hours are 9 AM to 6 PM Monday to Friday.,LinkedIn,28,Female,"Bengaluru, India",2026-11-13 05:11:59,Neutral
+"Honestly, Prompt and courteous resolution by the support specialist today. Very satisfied with the outcome.",Twitter,19,Male,"Berlin, Germany",2026-11-05 07:28:59,Positive
+Feedback: The build quality of this new phone is spectacular! Premium matte finish and feels sturdy in hand.,Twitter,38,Female,"Delhi, India",2026-10-19 09:26:59,Positive
+My thoughts: Extremely flimsy materials used for the casing. Started creaking after just two weeks of light use.,Twitter,21,Female,"Toronto, Canada",2026-10-23 17:55:59,Negative
+"My thoughts: The OLED display is crisp, vibrant, and battery life easily lasts a day and a half.",YouTube,24,Male,"Tokyo, Japan",2026-11-11 07:08:59,Positive
+Review: Disappointed with the camera sensor in low light. Grainy photos and slow autofocus.,Facebook,21,Male,"New York, USA",2026-10-22 14:18:59,Negative
+"Update: The package includes a USB-C charging cable, warranty card, and quick start guide.",YouTube,19,Prefer not to say,"Toronto, Canada",2026-10-14 02:33:59,Neutral
+Just wanted to say: Hands down the most comfortable wireless headphones I have ever worn. Noise cancellation is magic!,Instagram,23,Non-Binary,"Delhi, India",2026-10-09 19:55:59,Positive
+Review: The hinge broke on day three. Very poor durability for a product advertised as rugged.,Twitter,21,Male,"Pune, India",2026-10-14 06:14:59,Negative
+My thoughts: The device weighs 185 grams and comes with a 5000 mAh internal battery.,LinkedIn,28,Male,"Hyderabad, India",2026-10-26 09:10:59,Neutral
+"Honestly, Sleek minimalist industrial design. Looks stunning on my work desk and setup.",Reddit,21,Female,"Delhi, India",2026-11-01 13:34:59,Positive
+Update: Buttons are loose and feel cheap. Definitely not worth the flagship price tag.,Reddit,28,Male,"Mumbai, India",2026-10-26 13:09:59,Negative
+"Just wanted to say: Color options available in the retail store are Midnight Black, Ice Silver, and Ocean Teal.",Twitter,19,Female,"Tokyo, Japan",2026-10-26 23:14:59,Neutral
+Just wanted to say: Remarkable ergonomics and buttery smooth 120Hz refresh rate. Exceeded all my expectations!,Twitter,21,Male,"New York, USA",2026-10-06 04:01:59,Positive
+"Honestly, The new v4.2 update made the interface so snappy and responsive! Love the redesign #TechUpdate",Reddit,23,Male,"Hyderabad, India",2026-10-21 19:11:59,Positive
+Review: The latest app update crashes immediately upon login on Android 14. Completely broken and unusable!,Facebook,24,Female,"Tokyo, Japan",2026-11-21 18:22:59,Negative
+"Honestly, Search filters are much faster now, saves me so much time browsing items.",Reddit,21,Male,"Tokyo, Japan",2026-11-01 04:55:59,Positive
+Review: Severe memory leak in the desktop version. Freezes my laptop whenever I open two tabs.,YouTube,42,Male,"Tokyo, Japan",2026-10-20 18:35:59,Negative
+"Honestly, The application was updated to version 3.8.1 this morning with security patches.",LinkedIn,23,Female,"Pune, India",2026-10-30 04:09:59,Neutral
+"Honestly, Dark mode looks gorgeous and the offline synchronization works like a charm. Well done devs!",Instagram,19,Male,"Toronto, Canada",2026-10-25 04:44:59,Positive
